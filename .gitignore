@@ -1,0 +1,4 @@
+node_modules/
+timetable-backend/node_modules/
+timetable-frontend/my-app/node_modules/
+.env
